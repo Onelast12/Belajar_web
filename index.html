@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        // function sapaSaya(waktu="malam"){
+        //     console.log("selamat " + waktu + "!");
+        // }
+
+        // sapaSaya();
+        // sapaSaya("siang");
+        // sapaSaya("pagi");
+
+        function sapa(nama){
+            return (nama === "bob") ? "hai bob": "bukan bob";
+        }
+
+        console.log(sapa("bob"));
+
+        function hitungDiskon(totalBelanja) {
+            if (totalBelanja >= 100000) {
+                return "Diskon 30%";
+            } else if (totalBelanja >= 50000) {
+                return "Diskon 20%";
+            } else if (totalBelanja >= 20000) {
+                return "Diskon 10%";
+            }
+            return "Tidak ada diskon";
+            }
+
+            console.log(hitungDiskon(120000)); // Diskon 30%
+            console.log(hitungDiskon(70000));  // Diskon 20%
+            console.log(hitungDiskon(30000));  // Diskon 10%
+            console.log(hitungDiskon(10000));  // Tidak ada diskon
+
+
+    </script>
+</body>
+</html>
